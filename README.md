@@ -4,7 +4,7 @@ Growth marketing, analítica de datos y automatización con IA — todavía deci
 
 Graduado en ADE, cursando el Máster en Marketing Digital e Inteligencia Artificial (INESDI) y en beca de Growth Digital Marketing en **Lotuscale**. Me gusta cerrar el ciclo completo: de la estrategia al prototipo funcional, con los bugs reales que aparecen por el camino documentados, no solo el resultado final.
 
-- 🔭 Ahora mismo: automatizaciones con n8n/Make para growth y lead-gen, análisis de datos con Python (pandas/scikit-learn) y medición con GA4/GTM/Looker Studio.
+- 🔭 Ahora mismo, en Lotuscale: un informe diario que antes llevaba media hora a mano, un monitor de afiliados que avisa cada hora, un asistente de IA para la dirección y una herramienta que califica empresas para ventas. Con n8n y Claude Code.
 - 🌱 Aprendiendo: a leer e interpretar mis propios análisis, no solo a producirlos.
 - 💬 Pregúntame sobre: growth marketing, automatización de procesos con IA, o análisis de datos aplicado a negocio.
 - 📫 Contacto: [LinkedIn](https://www.linkedin.com/in/carlos-garcia-arisco-vilchez) · [Portfolio](https://carlosarisco55-max.github.io/)
@@ -13,6 +13,7 @@ Graduado en ADE, cursando el Máster en Marketing Digital e Inteligencia Artific
 
 #### 🚀 Proyectos destacados
 
+- **[Costea](https://carlosarisco55-max.github.io/costea/)** — prototipo de agente de IA para hostelería, presentado al Microsoft Agent-a-Thon: lee la foto de un albarán, detecta subidas de precio y recalcula el food cost.
 - **[agentes-make-oliu](https://github.com/carlosarisco55-max/agentes-make-oliu)** — dos agentes de IA en Make con filtro fijo de seguridad; incluye un bug real de regex encontrado y corregido.
 - **[rag-local-documentos](https://github.com/carlosarisco55-max/rag-local-documentos)** — agente RAG local sobre CV y proyectos propios, embeddings + SQLite, evaluado con 23 preguntas.
 - **[lead-generation-multicanal](https://github.com/carlosarisco55-max/lead-generation-multicanal)** — automatización end-to-end en n8n con auditoría propia de seguridad/fiabilidad.
